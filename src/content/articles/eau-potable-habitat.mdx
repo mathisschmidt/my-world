@@ -1,0 +1,81 @@
+---
+title: "Homes of Tomorrow: Making Drinking Water on the Roof"
+author: "Mathis Schmidt"
+date: 2026-12-15
+tags: ["Water", "Habitat", "Solar", "Low-tech"]
+---
+
+import Figure from '../../components/mdx/Figure';
+
+I want to write a series about the home of tomorrow, and what our cities should be. I think they should produce part of what they consume instead of only importing it. I'm starting with the most basic thing: drinking water.
+
+## The problem
+
+In 2024, [2.1 billion people still lacked safely managed drinking water](https://www.who.int/news/item/26-08-2025-1-in-4-people-globally-still-lack-access-to-safe-drinking-water---who--unicef), and 106 million drank untreated surface water. More people need water, and we have polluted a lot of what we had. So the question is not only where to find drinking water, but how to produce it in a way that lasts.
+
+## The usual answers
+
+**Bring it from the mountains.** Good where there are mountains with water, but it has to be transported, and it does not help every coast.
+
+**Desalinate seawater.** Reverse osmosis pushes seawater through a membrane. It works at large scale, and a [US Department of Energy study](https://www.energy.gov/sites/default/files/2017/12/f46/Seawater_desalination_bandwidth_study_2017.pdf) puts the state of the art around 3 kWh per m³. It also leaves brine behind: one [global study](https://pubmed.ncbi.nlm.nih.gov/30677901/) estimated about 142 million m³ of brine per day, for 95 million m³ of desalinated water.
+
+[Electrodialysis](https://lienhard.mit.edu/electrodialysis) is another option: an electric field and selective membranes pull the salt ions out. (Not to be confused with electrolysis, which splits water into hydrogen and oxygen and does not give you drinking water.)
+
+Even with green electricity, these plants still need power, membranes, pumps and spare parts. Could the sun do the job more directly?
+
+## An experiment in the desert
+
+In an Arte series I saw the "desert biosphere" of the [Low-tech Lab](https://lowtechlab.org/media/pages/le-low-tech-lab/les-actions/en-cours-biosphere-capsule-en-milieu-aride/1723ad902f-1762359734/biosphere_rapportdesert_numerique_p1.pdf) (report in French). Corentin de Chatelperron and Caroline Pultz lived for four months by the sea in Baja California, and made their fresh water with solar stills:
+
+1. Seawater drips onto a fabric inside an insulated box.
+2. A glass pane closes the box. The sun heats the fabric and the water evaporates.
+3. It condenses on the glass, runs down into a gutter and is collected.
+4. The leftover salty water leaves at the bottom.
+
+<Figure src="/articles/eau-potable-habitat/still.svg" alt="Solar still: seawater drips onto a black fabric in an insulated box, evaporates, condenses on the sloped glass and runs into a gutter, while salty water leaves at the bottom." />
+
+What they report:
+
+- about 3 to 4 litres of fresh water per m² per day;
+- 14 m² of stills, which reached their goal of 40 litres a day after two months of improvements (straw insulation, tuning the drip, keeping bees away, filtering the seawater);
+- glass and brine channel cleaned every day;
+- the water is **not** drinkable as it comes out: it has too few minerals, so they remineralised it through a ceramic filter.
+
+## My proposal: put the stills on the roof
+
+Take buildings near the sea that are useful on their own, and if possible not made of concrete. For example farm shelters: a roof, and the soil of a vegetable garden directly under it.
+
+The catch is light. The black fabric of a still absorbs the sunlight, and the plants underneath need it. So the roof would alternate strips: one strip of still, one strip of clear glazing.
+
+<Figure src="/articles/eau-potable-habitat/roof.svg" alt="Cross-section of the roof: still strips and clear glazing strips alternate. The soil is shaded under the stills and lit under the glazing." />
+
+Shade is not always a disaster: a [meta-analysis on crops under reduced light](https://doi.org/10.1007/s13593-022-00783-7) found that leafy vegetables and root crops cope much better than maize or beans. The idea of a greenhouse that also makes fresh water from seawater is not new either, see the [seawater greenhouse](https://en.wikipedia.org/wiki/Seawater_greenhouse).
+
+## Some first numbers
+
+Take a 100 m² roof, half stills and half glazing, on a sunny day, and assume the desert yield holds:
+
+| | |
+|---|---|
+| Still area | 50 m² |
+| Yield | 3 to 4 L/m²/day |
+| Fresh water | 150 to 200 L/day |
+| Drinking water per person (my assumption) | 2 to 3 L/day |
+| People supplied | roughly 50 to 100 |
+
+For drinking water, that is not a silly amount.
+
+Is 3 to 4 litres a good result? Evaporating one litre takes about 2.4 MJ. If a sunny day gives 6 kWh (21.6 MJ) per m², a single-stage still could never do better than about 9 litres. So 3 to 4 litres uses 35 to 45 % of the sun. There is room to improve, but not by a factor of ten.
+
+## What does not work yet
+
+- **Irrigation.** The stills will probably not water the garden. In the desert experiment, 10 m² of soil-less crops circulated 24 litres a day, and soil needs much more. 50 m² or more of garden could use most or all of the production.
+- **Light.** I have not calculated how much light really reaches the soil.
+- **Seasons.** The numbers come from a sunny desert. A cloudy or winter day will give less.
+- **Maintenance.** Someone has to clean the glass and remove the salt, on a roof. Storms can stop production.
+- **Salt and brine.** The leftover has to go somewhere. Turning it into salt is an option the team mentions.
+- **Water quality.** Remineralisation is needed, and the water should be tested before anyone relies on it.
+
+## Next
+
+The obvious way to get more out of each square metre is to give it more sun: for example mirrors that concentrate light on the still. That is for the next article.
