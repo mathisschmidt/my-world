@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 255" font-family="system-ui,sans-serif" font-size="15" fill="#e2e8f0">
+<rect width="400" height="255" fill="#0f172a"/>
+<circle cx="200" cy="34" r="18" fill="#facc15"/>
+<path d="M65 62v42m-5-8l5 8 5-8" stroke="#facc15" stroke-width="2" fill="none"/>
+<rect x="20" y="112" width="90" height="16" fill="#020617" stroke="#94a3b8"/>
+<text x="65" y="150" text-anchor="middle" fill="#e2e8f0">still</text>
+<text x="65" y="195" text-anchor="middle" fill="#94a3b8">shade</text>
+<path d="M155 62v42m-5-8l5 8 5-8" stroke="#facc15" stroke-width="2" fill="none"/>
+<rect x="110" y="112" width="90" height="16" fill="#38bdf8" stroke="#94a3b8"/>
+<text x="155" y="150" text-anchor="middle" fill="#e2e8f0">glazing</text>
+<path d="M110 160h90v55h-90z" fill="#facc15" opacity=".22"/>
+<text x="155" y="195" text-anchor="middle" fill="#fde047">light</text>
+<path d="M245 62v42m-5-8l5 8 5-8" stroke="#facc15" stroke-width="2" fill="none"/>
+<rect x="200" y="112" width="90" height="16" fill="#020617" stroke="#94a3b8"/>
+<text x="245" y="150" text-anchor="middle" fill="#e2e8f0">still</text>
+<text x="245" y="195" text-anchor="middle" fill="#94a3b8">shade</text>
+<path d="M335 62v42m-5-8l5 8 5-8" stroke="#facc15" stroke-width="2" fill="none"/>
+<rect x="290" y="112" width="90" height="16" fill="#38bdf8" stroke="#94a3b8"/>
+<text x="335" y="150" text-anchor="middle" fill="#e2e8f0">glazing</text>
+<path d="M290 160h90v55h-90z" fill="#facc15" opacity=".22"/>
+<text x="335" y="195" text-anchor="middle" fill="#fde047">light</text>
+<path d="M22 128v87M378 128v87" stroke="#94a3b8" stroke-width="4"/>
+<rect x="10" y="215" width="380" height="30" fill="#78350f"/><text x="200" y="235" text-anchor="middle" fill="#e2e8f0">soil (vegetable garden)</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" font-family="system-ui,sans-serif" font-size="15" fill="#e2e8f0">
+<rect width="400" height="360" fill="#0f172a"/>
+<circle cx="360" cy="34" r="18" fill="#facc15"/>
+<path d="M50 90L350 160V250L50 180Z" fill="#1e293b"/>
+<path d="M50 180L350 250V272L50 202Z" fill="#a16207"/>
+<path d="M50 172L350 242" stroke="#000" stroke-width="12"/><path d="M50 166L350 236" stroke="#94a3b8" stroke-width="2"/>
+<path d="M50 90L350 160" stroke="#7dd3fc" stroke-width="6"/><path d="M50 90V180M350 160V250" stroke="#94a3b8" stroke-width="4"/>
+<path d="M110 172q-10-14 0-26t0-24m80 68q-10-14 0-26t0-24m80 68q-10-12 0-24t0-18" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<path d="M20 120H70V150" stroke="#22d3ee" stroke-width="3" fill="none"/><circle cx="70" cy="162" r="3" fill="#22d3ee"/>
+<path d="M326 176v12h22v-12" stroke="#38bdf8" stroke-width="3" fill="none"/><path d="M348 186H385V290" stroke="#38bdf8" stroke-width="3" fill="none"/>
+<path d="M350 246l20 14v45" stroke="#f97316" stroke-width="3" fill="none"/>
+<text x="10" y="65" text-anchor="start" fill="#22d3ee">1. seawater drips in</text>
+<text x="10" y="82" text-anchor="start" fill="#22d3ee">onto black fabric</text>
+<text x="215" y="65" text-anchor="start" fill="#fde047">2. sun heats it,</text>
+<text x="215" y="82" text-anchor="start" fill="#fde047">water evaporates</text>
+<text x="230" y="110" text-anchor="middle" fill="#7dd3fc">glass</text>
+<text x="390" y="325" text-anchor="end" fill="#38bdf8">3. fresh water, via the gutter</text>
+<text x="390" y="348" text-anchor="end" fill="#fb923c">4. salty water (brine) out</text>
+<text x="120" y="262" text-anchor="middle" fill="#fbbf24">insulation</text>
+</svg>
